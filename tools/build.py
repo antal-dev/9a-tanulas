@@ -5,7 +5,7 @@ Csak a Python 3 alapcsomagja kell hozzá, semmi más."""
 import json, os, glob, html
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-UPDATED = "2026. december 11."
+UPDATED = "2026. december 17."
 TODAY = "2026-12-11"  # ehhez képest jelöli a lejárt határidőket
 
 SUBJECTS = [
